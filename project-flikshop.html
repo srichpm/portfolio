@@ -70,21 +70,47 @@
   .collateral-btn.secondary:hover { border-color: var(--rust); color: var(--rust) !important; }
 </style>
 
-</head>
+<style>
+  .proj-hero {padding:52px 0 36px}
+  .proj-body {padding:42px 0 12px}
+  .proj-body h2{line-height:1.22;font-size:clamp(26px,3vw,33px)}
+  .proj-body p,.proj-body li{line-height:1.72}
+  .proj-tag,.collateral-btn{color:white!important;background:#9c360b}
+  .collateral-btn.secondary{color:var(--ink)!important}
+  .lead{font:400 clamp(21px,3vw,27px)/1.38 Fraunces,serif;max-width:740px}
+  .proj-meta{gap:20px 32px}
+  .proj-body .note-box{background:#efe7d6;margin:24px 0;padding:20px 24px;border-left:3px solid var(--rust);max-width:700px}
+  .proj-body .note-box p:last-child{margin-bottom:0}
+  .proj-body .video-block{max-width:360px;justify-self:center}
+  .proj-body .video-desc{font-size:14px}
+  .proj-footer{padding:26px 0 60px}
+  .proj-footer .wrap,.proj-footer .endlinks{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+  .bars{max-width:700px;margin:26px 0}
+  .bars div{margin:15px 0;font-size:15px}
+  .bars b{float:right}
+  .bars span{display:block;height:9px;margin-top:6px;background:linear-gradient(90deg,#9c360b var(--fill),#e7dac2 var(--fill))}
+  .sequence{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0}
+  .sequence div{padding:22px 18px;background:#e4e9ed;border-top:3px solid #1d3557;font-size:15px}
+  .sequence strong{font:600 23px Fraunces,serif;display:block;color:#1d3557;margin-bottom:10px}
+  .proj-body .source{color:#514d45;font-size:14px}
+  .proj-body a{color:var(--rust-deep)}
+  @media(max-width:650px){.wrap{padding:0 20px}.nav-mark{font-size:16px;max-width:49%}.back-link{text-align:right;font-size:11px;max-width:45%}.proj-hero,.proj-body{padding-top:30px}.sequence{grid-template-columns:1fr}.proj-meta{gap:14px 22px}.proj-body .video-grid{display:grid;grid-template-columns:1fr}.proj-tag{letter-spacing:1px}.proj-body li{font-size:16px}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
 <body>
 <nav>
   <div class="wrap">
     <div class="nav-mark"><a href="index.html">S. RENAY RICHARDSON</a></div>
-    <a class="back-link" href="index.html#projects">&larr; Back to Portfolio</a>
+    <a class="back-link" href="index.html#projects">&larr; Portfolio</a>
   </div>
 </nav>
 
 <header class="proj-hero">
   <div class="wrap">
     <span class="proj-tag">Product Management · Client Team Project</span>
-    <h1>Flikshop — Product Journey Redesign</h1>
+    <h1>Flikshop</h1><p class="lead">Should a postcard service pursue new customers or make its other services easier for families to find?</p>
     <div class="proj-meta">
-      <div>Timeframe<span>8 months</span></div>
+      
 <div>Methodology<span>Agile (4 sprint cycles)</span></div>
 <div>Role<span>Product Manager</span></div>
 <div>Tools Used<span>Trello, Figma</span></div>
@@ -94,53 +120,40 @@
 
 <main class="proj-body">
   <div class="wrap">
-    <h2>Overview</h2>
-<p>Product Journey Redesign &mdash; bridging distance by designing digital solutions for connection. Over four sprint cycles spanning nine months, our team developed a strategic branding and marketing plan through a redesign of Flikshop's mobile platform and website, refreshing the UX/UI to modern standards with a focus on accessibility, visuals, onboarding, and brand cohesion.</p>
-<p>As Product Manager, I analyzed qualitative and quantitative data to define pain points and user needs, defined the product vision and roadmap in alignment with business goals, developed user flow strategies and wireframe guidelines for web and mobile, and facilitated design sessions and stakeholder meetings to drive team collaboration.</p>
-
-<h2>The Client</h2>
-<p>Founded in 2016, Flikshop simplifies communication between incarcerated individuals and their families by letting users send personalized postcards from a phone or computer directly to correctional facilities, at an affordable price.</p>
-<p>Flikshop has since expanded well beyond postcards: Flikshop School of Business exposes currently and formerly incarcerated individuals to entrepreneurship and workforce-readiness skills; Flikshop Angels lets families and nonprofit partners pre-purchase and deliver credits to incarcerated individuals; and Flikshop Neighborhood connects community organizations and second-chance employers with the resources and programs formerly incarcerated people need. For its founder and CEO, Marcus Bullock, the product is personal &mdash; he has spoken publicly about how staying connected to family through mail during his own incarceration kept him going.</p>
-
-<h2>Problem Statement</h2>
-<p>Flikshop's rapid expansion left it with low product adoption and a fractured user experience across its growing set of services. The company faced a strategic fork: invest in expanding its market, or invest in improving the experience for its existing users &mdash; without clear research to guide the decision, leadership was hesitant to move in either direction. Flikshop needed a data-driven approach to inform its next steps in brand and market strategy.</p>
-
-<h2>Discovery</h2>
-<p>We started by understanding the landscape and user needs. A competitive analysis assessed Flikshop against existing solutions to identify gaps and differentiation opportunities; the result showed Flikshop already offers a more diverse set of product offerings than its competitors.</p>
-<p>In parallel, we surveyed two potential expansion audiences &mdash; military families (6 responses, a 17-question survey) and elderly users and their family members (20 responses, a 23-question survey) &mdash; to test whether either group represented a viable growth segment. Military respondents reported near-daily access to technology even while stationed abroad and consistently preferred texting and video calling over physical media; the communication friction they did report came from time zones and connectivity, not something Flikshop could solve. Elderly respondents were similarly comfortable with digital photo-sharing and split on whether they'd want a physical-mail alternative at all.</p>
-<p>Our recommendation: don't prioritize additional business resources on acquiring either audience. Both groups already had preferred, working methods for staying in touch, limiting Flikshop's potential utility to them.</p>
-
-<h2>Design</h2>
-<p>With the guiding question &ldquo;How do we get Flikshop users to enroll in and use more vertical products?&rdquo;, we shifted our mapping approach &mdash; running a Q&amp;A session with the client instead of a traditional mapping exercise to surface marketing and process gaps across the current product suite. From those answers, we built &ldquo;How Might We&rdquo; questions for each product service, and the client voted on which directions to sketch. From there, the team moved through sketching, deciding, and prototyping.</p>
-
-<h2>Testing </h2>
-<p>To validate the prototype, we built a user testing plan covering both current Flikshop users and people unfamiliar with the product, to establish a benchmark for measuring improvement. Testers worked through four core tasks: create a new account, find Flikshop's course offerings, book a demo for Flikshop Neighborhoods, and create and send a postcard.</p>
-
-<h2>Deliverables</h2>
-<p>The team shifted focus from the iOS app to the mobile web application, creating a unified solution for the mobile and desktop website experience. This included an updated information architecture to reduce friction in the user journey and redesigned landing pages for flagship products. A set of interaction walkthroughs from the redesigned experience, covering onboarding, core navigation, and the Flikshop Angels donation flow.  </p>
-  <div class="video-grid">
+    
+<h2>The decision</h2>
+<p>Flikshop helps families send postcards to loved ones who are incarcerated. As it added services, people had trouble finding them. The team had to choose where to invest next.</p>
+<p>As Product Manager, I set the roadmap, facilitated design sessions with the team and client, and guided our web and mobile flows over four sprints.</p>
+<h2>Testing the expansion idea</h2>
+<p>We surveyed six military family respondents and 20 older adults or family members. Military respondents already used messaging and video calls. Time zones and connectivity caused problems that mailed postcards were unlikely to solve. Older respondents were comfortable sharing photos digitally and divided on physical mail.</p>
+<aside class="note-box"><p><strong>My team’s recommendation</strong></p><p>With only 26 responses, we had limited evidence for expanding into either market. We recommended using the next design cycle to help existing customers discover more of Flikshop.</p></aside>
+<h2>One entry point for three services</h2>
+<p>We moved the prototype from an iOS focus to a shared web experience for desktop and mobile. We introduced the services during onboarding, then put a switcher on the home screen so people could move between them without repeating the tutorial.</p>
+<h2>Prototype walkthroughs</h2>
+<div class="video-grid">
   <div class="video-block">
-    <video controls preload="metadata" src="flikshop-onboarding-tutorial.mp4"></video>
+    <video controls preload="none" poster="flikshop-onboarding-tutorial.webp" src="flikshop-onboarding-tutorial.mp4"></video>
     <div class="video-caption">Onboarding Tutorial</div>
     <p class="video-desc">Introduces an overview of Flikshop's services at the very start of the user journey. Once an account is created, each service gets its own dedicated page, guiding users straight to the features they want to explore.</p>
   </div>
   <div class="video-block">
-    <video controls preload="metadata" src="flikshop-central-navigation.mp4"></video>
+    <video controls preload="none" poster="flikshop-central-navigation.webp" src="flikshop-central-navigation.mp4"></video>
     <div class="video-caption">Central Navigation Bar</div>
     <p class="video-desc">On the home page, a single app button gives access to all three services, paired with an introductory tutorial that directs users to the information and services they need.</p>
   </div>
   <div class="video-block">
-    <video controls preload="metadata" src="flikshop-angel-donation-flow.mp4"></video>
+    <video controls preload="none" poster="flikshop-angel-donation-flow.webp" src="flikshop-angel-donation-flow.mp4"></video>
     <div class="video-caption">Flikshop Angels — Donation &amp; Rewards</div>
     <p class="video-desc">Angels encourages users to actively support incarcerated individuals and their families through small, recurring donations. The Rewards section sustains that giving by unlocking perks as users donate, adding a light incentive to keep supporting.</p>
   </div>
 </div>
 </div>
-</main>
-
+<div class="wrap">
+<h2>How I’d evaluate the redesign</h2>
+<p>Our test plan included current and first-time users. We chose four tasks: create an account, find a course, book a demo, and send a postcard. I’d compare completion rates for each task to see whether the other services became easier to find while keeping the postcard flow easy to complete.</p></div></main>
 <footer class="proj-footer">
   <div class="wrap">
-    <a href="index.html#projects">&larr; Back to all projects</a>
+    <a href="index.html#projects">&larr; All projects</a><a href="project-passport.html">Passport research →</a>
   </div>
 </footer>
 </body>

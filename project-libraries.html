@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Libraries and Their Proposed Impact with Open Data — S. Renay Richardson</title>
+<title>Libraries &amp; Open Data — S. Renay Richardson</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
@@ -56,19 +56,45 @@
   .collateral-btn.secondary:hover { border-color: var(--rust); color: var(--rust) !important; }
 </style>
 
-</head>
+<style>
+  .proj-hero {padding:52px 0 36px}
+  .proj-body {padding:42px 0 12px}
+  .proj-body h2{line-height:1.22;font-size:clamp(26px,3vw,33px)}
+  .proj-body p,.proj-body li{line-height:1.72}
+  .proj-tag,.collateral-btn{color:white!important;background:#9c360b}
+  .collateral-btn.secondary{color:var(--ink)!important}
+  .lead{font:400 clamp(21px,3vw,27px)/1.38 Fraunces,serif;max-width:740px}
+  .proj-meta{gap:20px 32px}
+  .proj-body .note-box{background:#efe7d6;margin:24px 0;padding:20px 24px;border-left:3px solid var(--rust);max-width:700px}
+  .proj-body .note-box p:last-child{margin-bottom:0}
+  .proj-body .video-block{max-width:360px;justify-self:center}
+  .proj-body .video-desc{font-size:14px}
+  .proj-footer{padding:26px 0 60px}
+  .proj-footer .wrap,.proj-footer .endlinks{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+  .bars{max-width:700px;margin:26px 0}
+  .bars div{margin:15px 0;font-size:15px}
+  .bars b{float:right}
+  .bars span{display:block;height:9px;margin-top:6px;background:linear-gradient(90deg,#9c360b var(--fill),#e7dac2 var(--fill))}
+  .sequence{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0}
+  .sequence div{padding:22px 18px;background:#e4e9ed;border-top:3px solid #1d3557;font-size:15px}
+  .sequence strong{font:600 23px Fraunces,serif;display:block;color:#1d3557;margin-bottom:10px}
+  .proj-body .source{color:#514d45;font-size:14px}
+  .proj-body a{color:var(--rust-deep)}
+  @media(max-width:650px){.wrap{padding:0 20px}.nav-mark{font-size:16px;max-width:49%}.back-link{text-align:right;font-size:11px;max-width:45%}.proj-hero,.proj-body{padding-top:30px}.sequence{grid-template-columns:1fr}.proj-meta{gap:14px 22px}.proj-body .video-grid{display:grid;grid-template-columns:1fr}.proj-tag{letter-spacing:1px}.proj-body li{font-size:16px}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
 <body>
 <nav>
   <div class="wrap">
     <div class="nav-mark"><a href="index.html">S. RENAY RICHARDSON</a></div>
-    <a class="back-link" href="index.html#projects">&larr; Back to Portfolio</a>
+    <a class="back-link" href="index.html#research">&larr; Portfolio</a>
   </div>
 </nav>
 
 <header class="proj-hero">
   <div class="wrap">
     <span class="proj-tag">Research Paper </span>
-    <h1>Libraries and Their Proposed Impact with Open Data</h1>
+    <h1>Libraries &amp; Open Data</h1>
     <div class="proj-meta">
       <div>Context<span>Graduate coursework, M.S. Human-Computer Interaction</span></div>
 <div>Format<span>Research paper</span></div>
@@ -79,12 +105,13 @@
 
 <main class="proj-body">
   <div class="wrap">
-    <h2>Overview</h2>
-<p>A research paper examining the impact of public libraries in underrepresented communities, and how those libraries can leverage Open Data to better serve their constituents.</p>
-<h2>Focus Areas</h2>
-<p>The research explored the intersection of civic institutions and public data access — looking at how libraries, as trusted community touchpoints, are positioned to translate Open Data into meaningful services for the populations that need them most.</p>
-
-<h2>Project Collateral</h2>
+    
+<h2>What can a resident do with an open dataset?</h2>
+<p>Publishing a dataset makes it available. Using it to choose a career path or understand a zoning change takes another set of skills. My graduate research examined how public libraries could bridge that gap, particularly for communities underserved by existing information services.</p>
+<h2>Start with a question people already ask</h2>
+<p>A job seeker might ask a librarian about training. A counselor could use local labor market data to compare demand for different occupations before recommending a program. The dataset becomes part of a decision the visitor already needs to make.</p>
+<h2>Design implications</h2>
+<p>I’d organize data resources around questions like “Which jobs are growing nearby?” and pair each resource with a short guide to its coverage and limitations. These are proposals from the paper. Their usefulness still needs to be tested with library staff and patrons.</p>
 <div class="collateral-row">
   <a class="collateral-btn" href="Richardson-Libraries-OpenData-Research.pdf" download>&darr; Read Full Research Paper (PDF)</a>
 </div>
@@ -93,7 +120,7 @@
 
 <footer class="proj-footer">
   <div class="wrap">
-    <a href="index.html#projects">&larr; Back to all projects</a>
+    <a href="index.html#research">&larr; All research</a><a href="project-pink-tank.html">The Pink Tank →</a>
   </div>
 </footer>
 </body>

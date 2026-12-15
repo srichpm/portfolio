@@ -77,12 +77,38 @@
   .proj-body {padding-bottom:0}
   @media(max-width:600px){.wrap{padding:0 20px}.proj-hero,.proj-body{padding-top:36px}.proj-meta{gap:16px}.nav-mark,.back-link{max-width:48%}.nav-mark{font-size:16px}.back-link{text-align:right;font-size:11px}}
 </style>
-</head>
+<style>
+  .proj-hero {padding:52px 0 36px}
+  .proj-body {padding:42px 0 12px}
+  .proj-body h2{line-height:1.22;font-size:clamp(26px,3vw,33px)}
+  .proj-body p,.proj-body li{line-height:1.72}
+  .proj-tag,.collateral-btn{color:white!important;background:#9c360b}
+  .collateral-btn.secondary{color:var(--ink)!important}
+  .lead{font:400 clamp(21px,3vw,27px)/1.38 Fraunces,serif;max-width:740px}
+  .proj-meta{gap:20px 32px}
+  .proj-body .note-box{background:#efe7d6;margin:24px 0;padding:20px 24px;border-left:3px solid var(--rust);max-width:700px}
+  .proj-body .note-box p:last-child{margin-bottom:0}
+  .proj-body .video-block{max-width:360px;justify-self:center}
+  .proj-body .video-desc{font-size:14px}
+  .proj-footer{padding:26px 0 60px}
+  .proj-footer .wrap,.proj-footer .endlinks{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+  .bars{max-width:700px;margin:26px 0}
+  .bars div{margin:15px 0;font-size:15px}
+  .bars b{float:right}
+  .bars span{display:block;height:9px;margin-top:6px;background:linear-gradient(90deg,#9c360b var(--fill),#e7dac2 var(--fill))}
+  .sequence{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0}
+  .sequence div{padding:22px 18px;background:#e4e9ed;border-top:3px solid #1d3557;font-size:15px}
+  .sequence strong{font:600 23px Fraunces,serif;display:block;color:#1d3557;margin-bottom:10px}
+  .proj-body .source{color:#514d45;font-size:14px}
+  .proj-body a{color:var(--rust-deep)}
+  @media(max-width:650px){.wrap{padding:0 20px}.nav-mark{font-size:16px;max-width:49%}.back-link{text-align:right;font-size:11px;max-width:45%}.proj-hero,.proj-body{padding-top:30px}.sequence{grid-template-columns:1fr}.proj-meta{gap:14px 22px}.proj-body .video-grid{display:grid;grid-template-columns:1fr}.proj-tag{letter-spacing:1px}.proj-body li{font-size:16px}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
 <body>
 <nav>
   <div class="wrap">
     <div class="nav-mark"><a href="index.html">S. RENAY RICHARDSON</a></div>
-    <a class="back-link" href="index.html#projects">&larr; Back to Portfolio</a>
+    <a class="back-link" href="index.html#projects">&larr; Portfolio</a>
   </div>
 </nav>
 
@@ -109,7 +135,7 @@
     <p>The sample store has two wave wigs and six curl bundles left. Looking at quantity alone, I might order wigs first. But the store sells five bundles a week and just one wig. The bundles will last about eight days. The wigs will last fourteen.</p>
     <figure>
       <a href="pink-inventory.webp"><img src="pink-inventory.webp" width="1920" height="1290" alt="Inventory dashboard showing eight days of cover for curl bundles and fourteen for wave wigs. View full size."></a>
-      <figcaption>I placed days of stock beside the number of units on hand so a seller can see why the larger pile needs attention first.</figcaption>
+      <figcaption>I placed days of stock beside the number of units on hand so a seller can see why the larger stock count needs attention first.</figcaption>
     </figure>
     <p class="eyebrow">02 &nbsp; Restock planning</p>
     <h2>What fits in a $2,000 order?</h2>
@@ -122,7 +148,7 @@
     <h2>What I’m testing in private beta</h2>
     <p>My own shop gave me a starting point. To see where other sellers think differently, I’m recruiting independent beauty business owners to try the planner with their own purchasing decisions.</p>
     <p>The first question I want to answer is whether a seller can explain a recommendation and decide when to override it. I’ll look at who completes a first draft, which quantities they change, and whether they return for their next buying cycle.</p>
-    <footer class="proj-footer"><a href="index.html#projects">&larr; Back to all projects</a></footer>
+    <footer class="proj-footer"><div class="endlinks"><a href="index.html#projects">&larr; All projects</a><a href="project-lsc.html">LSC Annual Report →</a></div></footer>
   </div>
 </main>
 </body>
