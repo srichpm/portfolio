@@ -269,6 +269,15 @@
     display: flex; justify-content: space-between; padding-top: 24px; border-top: 1px solid var(--line);
     font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #8a8172; flex-wrap: wrap; gap: 10px;
   }
+  #projects .projects-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .project-card.tank { display:grid; grid-column:1/-1; grid-template-columns: 4fr 6fr; align-items:center; overflow:hidden; padding:0; }
+  .tank-copy { padding:clamp(24px,3vw,44px); }
+  .tank h3 { font-size:clamp(32px,3.4vw,48px); }
+  .tank .link-tag { background:var(--rust-deep,#92330c); color:white; padding:12px 17px; border-radius:3px; font-size:13px; }
+  .tank:hover .link-tag { background:var(--ink); color:white; }
+  .tank-image { background:#eddade; padding:6% 6% 0; align-self:stretch; display:flex; align-items:end; }
+  .tank-image img { display:block; width:100%; height:auto; border-radius:7px 7px 0 0; box-shadow:0 5px 28px #54152b22; }
+  @media(max-width:760px){#projects .projects-grid,.project-card.tank {grid-template-columns:1fr;} }
 </style>
 </head>
 <body>
@@ -388,6 +397,15 @@
   <div class="wrap">
     <div class="section-label"><span class="num">02</span><h2>Special Projects</h2></div>
     <div class="projects-grid">
+      <a class="project-card tank" href="project-pink-tank.html">
+        <div class="tank-copy">
+          <span class="project-tag">Founder and Product Manager</span>
+          <h3>The Pink Tank</h3>
+          <p>I built a planning tool for independent wig and extension sellers to decide what to reorder, how much to buy, and what can wait.</p>
+          <span class="link-tag">View case study &rarr;</span>
+        </div>
+        <div class="tank-image"><img loading="lazy" src="pink-restock.webp" width="1920" height="1290" alt="Restock planner with a sample purchase draft"></div>
+      </a>
       <a class="project-card" href="project-passport.html">
         <span class="project-tag">UX Research</span>
         <h3>US Passport Services &mdash; Travel.gov</h3>
