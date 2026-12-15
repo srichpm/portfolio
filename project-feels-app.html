@@ -115,7 +115,7 @@
       <li><strong>Save to Spotify</strong> — the user can save the generated playlist directly to their own Spotify account with a single action, so the result isn't just a preview, it's something they leave with.</li>
     </ul>
 
-    <h2>Design & Development</h2>
+    <h2>Design & Development v1</h2>
     <p>I built the interface in React.js with Material UI to keep the component system consistent and quick to iterate on, since this was a solo build with no design or engineering handoff. The focus was on making a multi-variable input flow (mood plus several refinement filters) feel lightweight and conversational rather than like a form.</p>
     <div class="stack-row">
       <span class="stack-pill">React.js</span>
@@ -125,10 +125,8 @@
       <span class="stack-pill">OAuth (Spotify Account Save)</span>
     </div>
 
-    <h2>A Note on the Live Demo</h2>
-    <div class="note-box">
-      <p><strong>Spotify has since deprecated the API endpoints and the Implicit Grant Flow this app relies on</strong>, so a live, working demo isn't available right now. This is a platform-side change outside my control rather than a reflection of the app's original functionality — at the time it was built, the full flow (mood input through sentiment analysis to saving a playlist to a user's Spotify account) worked end to end. I'm noting this transparently rather than leaving a broken link or an unexplained gap. A link to the code repository is <a href="https://github.com/neekrich/FeelsRec">available in Github</a></p>
-    </div>
+    <h2>Design & Development v2</h2>
+    <p>Since the original build, Spotify modified their PKCE authentication method and moved some of their recommendation APIs behind a paywall. While adjusting the code to work, I updated the visual design to include animation, album cover changes, and an overall more editorial look and feel. </p>
   </div>
 </main>
 
