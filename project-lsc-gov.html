@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Redesigning LSC.gov — S. Renay Richardson</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --ink: #17140f;
+    --paper: #f6f1e7;
+    --paper-alt: #efe7d6;
+    --rust: #c1440e;
+    --rust-deep: #9c360b;
+    --olive: #5b6047;
+    --line: #d8cdb4;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--paper); color: var(--ink); font-family: 'Inter', sans-serif; line-height: 1.6; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 0 32px; }
+  nav { position: sticky; top: 0; z-index: 50; background: rgba(246,241,231,0.92); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 68px; max-width: 1180px; }
+  .nav-mark { font-family: 'Fraunces', serif; font-weight: 700; font-size: 20px; letter-spacing: -0.3px; }
+  .nav-mark a { color: var(--ink); text-decoration: none; }
+  .back-link { font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: var(--ink); text-decoration: none; opacity: 0.75; }
+  .back-link:hover { opacity: 1; color: var(--rust); }
+
+  .proj-hero { padding: 70px 0 40px; border-bottom: 1px solid var(--line); }
+  .proj-tag { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; background: var(--rust); color: var(--paper); display: inline-block; padding: 5px 12px; border-radius: 2px; margin-bottom: 20px; }
+  .proj-hero h1 { font-family: 'Fraunces', serif; font-weight: 700; font-size: clamp(34px, 6vw, 58px); line-height: 1.04; letter-spacing: -1px; margin-bottom: 20px; }
+  .proj-meta { display: flex; gap: 32px; flex-wrap: wrap; margin-top: 28px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--olive); }
+  .proj-meta div span { display: block; color: var(--ink); font-size: 13px; margin-top: 3px; font-family: 'Inter', sans-serif; font-weight: 600; }
+
+  .proj-body { padding: 56px 0; }
+  .proj-body h2 { font-family: 'Fraunces', serif; font-weight: 600; font-size: 26px; margin: 40px 0 14px; letter-spacing: -0.3px; }
+  .proj-body h2:first-child { margin-top: 0; }
+  .proj-body p { font-size: 16.5px; color: #34302a; margin-bottom: 16px; max-width: 700px; }
+  .proj-body ul, .proj-body ol { margin: 0 0 16px 22px; max-width: 700px; }
+  .proj-body li { font-size: 16.5px; color: #34302a; margin-bottom: 8px; }
+  .proj-body li::marker { color: var(--rust); font-weight: 600; }
+  .proj-body li strong { color: var(--ink); }
+
+  .note-box {
+    background: var(--paper-alt);
+    border-left: 3px solid var(--rust);
+    padding: 18px 22px;
+    margin: 24px 0;
+    max-width: 700px;
+    border-radius: 2px;
+  }
+  .note-box p { margin-bottom: 0; font-size: 15px; }
+  .note-box p strong { color: var(--rust-deep); }
+
+  .stack-row { display: flex; gap: 10px; flex-wrap: wrap; margin: 16px 0 8px; }
+  .stack-pill {
+    font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.5px;
+    background: var(--paper-alt); color: var(--ink); border: 1px solid var(--line);
+    padding: 6px 14px; border-radius: 20px;
+  }
+
+  .proj-footer { padding: 40px 0 100px; border-top: 1px solid var(--line); margin-top: 40px; }
+  .proj-footer a { font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rust); }
+
+  .collateral-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px; }
+  .collateral-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.5px;
+    text-transform: uppercase; background: var(--rust); color: var(--paper) !important;
+    padding: 10px 16px; border-radius: 3px; text-decoration: none !important;
+  }
+  .collateral-btn:hover { background: var(--rust-deep); }
+  .collateral-btn.secondary {
+    background: transparent; color: var(--ink) !important; border: 1px solid var(--ink);
+  }
+  .collateral-btn.secondary:hover { border-color: var(--rust); color: var(--rust) !important; }
+  .feels-title { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+  .feels-title h1 { margin: 0; }
+  .feels-title a { min-height: 46px; color: white !important; padding: 12px 20px; }
+  .feels-title a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+  .feels-preview { display: block; margin-top: 32px; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; box-shadow: 0 10px 28px #17140f12; }
+  .feels-preview img { display: block; width: 100%; height: auto; }
+  @media (max-width: 600px) {
+    .proj-hero { padding: 36px 0 28px; }
+    .proj-meta { gap: 14px 24px; margin-top: 20px; }
+    .feels-preview { margin: 24px auto 0; max-width: 390px; }
+  }
+</style>
+
+<style>
+  .proj-hero {padding:52px 0 36px}
+  .proj-body {padding:42px 0 12px}
+  .proj-body h2{line-height:1.22;font-size:clamp(26px,3vw,33px)}
+  .proj-body p,.proj-body li{line-height:1.72}
+  .proj-tag,.collateral-btn{color:white!important;background:#9c360b}
+  .collateral-btn.secondary{color:var(--ink)!important}
+  .lead{font:400 clamp(21px,3vw,27px)/1.38 Fraunces,serif;max-width:740px}
+  .proj-meta{gap:20px 32px}
+  .proj-body .note-box{background:#efe7d6;margin:24px 0;padding:20px 24px;border-left:3px solid var(--rust);max-width:700px}
+  .proj-body .note-box p:last-child{margin-bottom:0}
+  .proj-body .video-block{max-width:360px;justify-self:center}
+  .proj-body .video-desc{font-size:14px}
+  .proj-footer{padding:26px 0 60px}
+  .proj-footer .wrap,.proj-footer .endlinks{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+  .bars{max-width:700px;margin:26px 0}
+  .bars div{margin:15px 0;font-size:15px}
+  .bars b{float:right}
+  .bars span{display:block;height:9px;margin-top:6px;background:linear-gradient(90deg,#9c360b var(--fill),#e7dac2 var(--fill))}
+  .sequence{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0}
+  .sequence div{padding:22px 18px;background:#e4e9ed;border-top:3px solid #1d3557;font-size:15px}
+  .sequence strong{font:600 23px Fraunces,serif;display:block;color:#1d3557;margin-bottom:10px}
+  .proj-body .source{color:#514d45;font-size:14px}
+  .proj-body a{color:var(--rust-deep)}
+  @media(max-width:650px){.wrap{padding:0 20px}.nav-mark{font-size:16px;max-width:49%}.back-link{text-align:right;font-size:11px;max-width:45%}.proj-hero,.proj-body{padding-top:30px}.sequence{grid-template-columns:1fr}.proj-meta{gap:14px 22px}.proj-body .video-grid{display:grid;grid-template-columns:1fr}.proj-tag{letter-spacing:1px}.proj-body li{font-size:16px}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
+<body>
+<nav>
+  <div class="wrap">
+    <div class="nav-mark"><a href="index.html">S. RENAY RICHARDSON</a></div>
+    <a class="back-link" href="index.html#projects">&larr; Portfolio</a>
+  </div>
+</nav>
+
+<header class="proj-hero">
+  <div class="wrap">
+    
+<span class="proj-tag">Legal Services Corporation · Web strategy</span><h1>Redesigning LSC.gov</h1><p class="lead">How do we help people find information they’re missing, then decide what the website needs next?</p><div class="proj-meta"><div>Current role<span>Web Product Owner</span></div><div>Platform<span>Drupal</span></div><div>Scope<span>Redesign and ongoing delivery</span></div></div></div></header><main class="proj-body"><div class="wrap">
+<h2>Where visitors were getting lost</h2>
+<p>Some pages on LSC.gov saw little traffic, and people were sending questions to the wrong place. I used engagement and navigation data from Google Analytics to guide how we organized content for the redesign.</p>
+<p>I led the launch and developed the page templates, categories and Drupal content types. Those decisions shaped what readers could find and how editors could organize new material. I also worked with IT on the move to Drupal 10.</p>
+<h2>What changed for visitors</h2>
+<p>Traffic to previously underperforming pages rose <strong>20%</strong>, and we received fewer misdirected questions. The traffic increase tells me more people reached those pages. To learn whether they found the right answer, I’d also ask visitors to complete a specific task and explain their next step.</p>
+<h2>Deciding where to invest</h2>
+<p>As I moved from web content management into product ownership, I took responsibility for the roadmap. I bring performance findings and recommendations to executive leadership and advise the CIO on funding major initiatives.</p>
+<div class="sequence"><div><strong>Selection</strong>I helped write the request for proposals, evaluated submissions and interviewed agencies.</div><div><strong>Priorities</strong>I decide which features move forward and write the criteria developers use to check the work.</div><div><strong>Delivery</strong>I track hours against our annual budget and monitor performance on a six-figure web support contract.</div></div>
+<p>Over two years of managing that vendor relationship, we delivered multiple improvements within budget and on our internal timelines.</p>
+<h2>Building design capacity</h2>
+<p>I worked with the Vice President of Government Relations and Public Affairs to define the Digital Designer role and help hire our first designer. I set goals and provided ongoing feedback on design decisions, project planning and usability.</p>
+<p>For a closer look at how I worked with our public affairs and data teams, explore <a href="project-lsc.html">LSC’s first interactive annual report</a>.</p></div></main>
+<footer class="proj-footer">
+  <div class="wrap">
+    <a href="index.html#projects">&larr; All projects</a><a href="project-lsc.html">LSC Annual Report →</a>
+  </div>
+</footer>
+</body>
+</html>
