@@ -103,6 +103,18 @@
   .proj-body a{color:var(--rust-deep)}
   @media(max-width:650px){.wrap{padding:0 20px}.nav-mark{font-size:16px;max-width:49%}.back-link{text-align:right;font-size:11px;max-width:45%}.proj-hero,.proj-body{padding-top:30px}.sequence{grid-template-columns:1fr}.proj-meta{gap:14px 22px}.proj-body .video-grid{display:grid;grid-template-columns:1fr}.proj-tag{letter-spacing:1px}.proj-body li{font-size:16px}}
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style><style>
+.decisions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 28px;margin:38px 0 50px}
+.decisions section{border-top:1px solid var(--line);padding-top:18px;display:flex;flex-direction:column}
+.decisions .eyebrow{margin:0 0 10px}
+
+.decisions section p:not(.eyebrow){margin-bottom:20px}
+.decisions figure{margin:auto 0 0}
+.decisions figure a{background:#e8c7cb;cursor:zoom-in}
+.proj-body .demo-note{font-size:14px;color:var(--olive)}
+.sales-example{border-left:3px solid var(--rust);padding:18px 24px;background:var(--paper-alt);margin-top:22px}
+.sales-example p:last-child{margin:0}
+@media(max-width:700px){.decisions{grid-template-columns:1fr;gap:30px}}
 </style></head>
 <body>
 <nav>
@@ -116,38 +128,44 @@
   <div class="wrap">
     <span class="proj-tag">Product management · Private beta</span>
     <h1>The Pink Tank</h1>
-    <p class="intro">When several products are running low and there’s only so much cash to spend, which ones should a seller reorder first?</p>
+    <p class="intro">I built The Pink Tank so solo beauty entrepreneurs can price their work, manage inventory, plan restocks and connect social posts to sales and bookings.</p>
     <div class="proj-meta">
       <div>Role<span>Founder and Product Manager</span></div>
-      <div>Audience<span>Independent wig and extension sellers</span></div>
-      <div>Focus<span>Inventory and purchasing</span></div>
+      <div>Audience<span>Solo beauty entrepreneurs</span></div>
+      <div>Focus<span>Business planning and sales attribution</span></div>
     </div>
   </div>
 </header>
 <main class="proj-body">
   <div class="wrap">
-    <h2>A problem from my own business</h2>
-    <p>Running Supre Hair Co., I could sell out of one length while cash sat tied up in another. My supplier could take two weeks to deliver an order and required a minimum of ten bundles. By the time a popular item sold out, I was already late placing the order.</p>
-    <p>I built The Pink Tank to bring sales pace, supplier constraints, and available cash into the same purchasing decision. I started with wig and extension sellers because I knew the trade-offs firsthand.</p>
-    <aside class="note-box"><p><strong>About this walkthrough</strong> &nbsp; Both screens come from the working dashboard in demo mode. All figures are fictional. Select a screenshot to see it at full size.</p></aside>
-    <p class="eyebrow">01 &nbsp; Inventory</p>
-    <h2>Which product will run out first?</h2>
-    <p>The sample store has two wave wigs and six curl bundles left. Looking at quantity alone, I might order wigs first. But the store sells five bundles a week and just one wig. The bundles will last about eight days. The wigs will last fourteen.</p>
-    <figure>
-      <a href="pink-inventory.webp"><img src="pink-inventory.webp" width="1920" height="1290" alt="Inventory dashboard showing eight days of cover for curl bundles and fourteen for wave wigs. View full size."></a>
-      <figcaption>I placed days of stock beside the number of units on hand so a seller can see why the larger stock count needs attention first.</figcaption>
-    </figure>
-    <p class="eyebrow">02 &nbsp; Restock planning</p>
-    <h2>What fits in a $2,000 order?</h2>
-    <p>With delivery fourteen days away, the store risks a six-day gap on curl bundles even if the seller orders today. I wanted the planner to make that timing visible and let the seller adjust the order before committing cash.</p>
-    <p>The draft suggests 17 bundles at $70 each and three wigs at $270 each. That uses the full $2,000 budget. The lip oil stays below target, so the seller can see what would have to change to make room for it.</p>
-    <figure>
-      <a href="pink-restock.webp"><img loading="lazy" src="pink-restock.webp" width="1920" height="1290" alt="Restock planner with $1,190 allocated to curl bundles and $810 to wave wigs. View full size."></a>
-      <figcaption>The planner shows the suggested quantity beside the editable order quantity. Sellers can review the assumptions, change the mix, and export a purchase draft.</figcaption>
-    </figure>
+    <h2>Where the idea started</h2>
+    <p>At Supre Hair Co., I could sell out of one length of hair while my money was tied up in another. My supplier needed up to two weeks to deliver, so a post that generated demand today could leave me short on inventory tomorrow.</p>
+    <p>What started as a restock spreadsheet became a product built around four decisions I kept making together. I wanted to see how a decision about what to promote would affect what I needed to buy next.</p>
+    <p class="demo-note">The screens below use fictional business data. Select a screen to see it at full size.</p>
+    <div class="decisions">
+      <section><p class="eyebrow">01 &nbsp; Pricing</p>
+        <h2>What should I charge?</h2><p>A wig can look profitable until I count the time it took to make it. The pricing calculator factors in materials, labor, shipping and selling fees so owners can compare retail and wholesale prices against their target margin.</p>
+        <figure><a href="pink-pricing-demo.webp"><img loading="lazy" src="pink-pricing-demo.webp" width="1920" height="1290" alt="Pricing calculator showing unit costs and a recommended retail price"></a></figure>
+      </section>
+      <section><p class="eyebrow">02 &nbsp; Inventory</p>
+        <h2>What’s likely to sell out first?</h2><p>Six bundles can sell out sooner than two wigs. I put the pace of sales beside each stock count so owners can see how many days of inventory they have left and where their cash is tied up.</p>
+        <figure><a href="pink-inventory-demo.webp"><img loading="lazy" src="pink-inventory-demo.webp" width="1920" height="1290" alt="Inventory dashboard showing units on hand, weekly sales and days of stock"></a></figure>
+      </section>
+      <section><p class="eyebrow">03 &nbsp; Restock planning</p>
+        <h2>What can I afford to reorder?</h2><p>A low-stock alert doesn’t tell me how to spend a limited budget. The planner weighs sales pace, supplier lead times and available cash. Owners can adjust quantities and see what fits before placing an order.</p>
+        <figure><a href="pink-restock-demo.webp"><img loading="lazy" src="pink-restock-demo.webp" width="1920" height="1290" alt="Restock planner showing how a sample $2,000 budget is allocated"></a></figure>
+      </section>
+      <section><p class="eyebrow">04 &nbsp; Content planning</p>
+        <h2>What should I promote next?</h2><p>When I only have time to film a few posts, I want them to support a business goal. Content Studio suggests ideas based on stock levels and sales priorities, then gives owners a calendar to plan and track each post.</p>
+        <figure><a href="pink-content-demo.webp"><img loading="lazy" src="pink-content-demo.webp" width="1920" height="1290" alt="Content Studio showing a suggested post, weekly sales and the publishing calendar"></a></figure>
+      </section>
+    </div>
+    <h2>From social posts to sales and bookings</h2>
+    <p>One question I couldn’t answer from social analytics alone was whether the people engaging with my content were becoming customers.</p>
+    <p>In The Pink Tank, an owner can record product sales against a published post or link a booking to it. When the appointment is complete, the app counts the service revenue. That puts views, saves, sales and bookings in one place.</p>
+    <aside class="sales-example"><p><strong>One Instagram post, two units sold.</strong> In the demo, a post featuring the Silk Lash Duo received 1,840 views and 52 saves. The seller recorded two units sold at $20 each against that post. Now they can weigh $40 in attributed sales alongside engagement when deciding what to film next.</p></aside>
     <h2>What I’m testing in private beta</h2>
-    <p>My own shop gave me a starting point. To see where other sellers think differently, I’m recruiting independent beauty business owners to try the planner with their own purchasing decisions.</p>
-    <p>The first question I want to answer is whether a seller can explain a recommendation and decide when to override it. I’ll look at who completes a first draft, which quantities they change, and whether they return for their next buying cycle.</p>
+    <p>I want to learn whether owners can explain a restock recommendation, recognize when to adjust it and use what they learn from sales to plan their next week of content. I’m especially interested in whether they return to the same workflow for their next buying cycle.</p>
     <footer class="proj-footer"><div class="endlinks"><a href="index.html#projects">&larr; All projects</a><a href="project-feels-app.html">Feels 2.0 →</a></div></footer>
   </div>
 </main>
